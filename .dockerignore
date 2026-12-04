@@ -1,0 +1,17 @@
+.git
+.gitignore
+.dockerignore
+Dockerfile
+README.md
+LICENSE
+client.py
+__pycache__/
+*.py[cod]
+*.log
+*.zip
+.DS_Store
+.venv/
+venv/
+.env
+.vscode/
+.idea/
