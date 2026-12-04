@@ -3,7 +3,7 @@
 **Course:** UE 5-3 Networking – HELB
 **Student:** costawaldyr
 **Docker Hub image:** [costawaldyr/chat-server](https://hub.docker.com/r/costawaldyr/chat-server)
-**Source code:** [github.com/Costawaldyr/chat-server-docker](https://github.com/Costawaldyr/chat-server-docker)
+**Source code:** [github.com/Costawaldyr/chat-server-docker](https://github.com/Costawaldyr/HELB-chat-server-docker)
 
 ---
 
